@@ -1,0 +1,29 @@
+/opt/SDclient/
+├── main.py              (755)
+├── config.py            (644)
+├── notifications.py     (644)
+├── tray.py              (644)
+├── glpi_api.py          (644)
+├── auth/                (755)
+│   ├── __init__.py      (644)
+│   ├── base.py          (644)
+│   ├── ldap_auth.py     (644)
+│   ├── local_auth.py    (644)
+│   └── manager.py       (644)
+├── ui/                  (755)
+│   ├── __init__.py      (644)
+│   ├── main_window.py   (644)
+│   ├── auth_dialog.py   (644)
+│   ├── ticket_list.py   (644)
+│   └── ticket_form.py   (644)
+├── icons/               (755)
+│   ├── logo.png         (644)
+│   ├── tray.png         (644)
+│   └── tray_attention.png (644)
+├── settings.conf        (644) ← Чтение для всех
+├── servicedesk.log      (666) ← Запись для всех
+├── requirements.txt     (644)
+└── install-system-wide.sh (755)
+
+/usr/share/applications/
+└── servicedesk-client.desktop (644)

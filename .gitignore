@@ -1,0 +1,48 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# RPM
+rpm/SOURCES/*.tar.gz
+rpm/BUILD/
+rpm/RPMS/
+rpm/SRPMS/
+*.rpm
+
+# Логи
+*.log
+*.log.raw
+/var/log/focus-r/
+
+# Конфиги с чувствительными данными
+settings.conf
+*.conf.local
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db

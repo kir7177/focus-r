@@ -1,0 +1,9 @@
+Focus.request
+Copyright 2026 kir7177 <kir7177@sanlesnoe.lan>
+
+Этот продукт включает программное обеспечение с открытым исходным кодом:
+- PyQt5 (GPL/Commercial)
+- requests (Apache 2.0)
+- Pillow (HPND)
+
+Полные тексты лицензий см. в папке LICENSES/
